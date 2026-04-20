@@ -1,6 +1,0 @@
-com\pucpr\Main.class
-com\pucpr\repository\UsuarioRepository.class
-com\pucpr\service\JwtService.class
-com\pucpr\repository\UsuarioRepository$1.class
-com\pucpr\handlers\AuthHandler.class
-com\pucpr\model\Usuario.class
