@@ -1,0 +1,19 @@
+[ {
+  "id" : "b8e9cc3a-d29c-4260-8516-889ec48f06c4",
+  "nome" : "adjsidjais j ijvodjf",
+  "email" : "dado@gmail.com",
+  "role" : "USER",
+  "senhaHash" : "$2a$12$ni.Mit9lZ8wo9QWd1NJkS.k3xkjqRsT6BUniUxJZWCcRzCdEDYc1S"
+}, {
+  "id" : "5575080b-f344-4026-b127-0588cc9549f8",
+  "nome" : "aifjasidfja  afas adasda",
+  "email" : "dadinho@gmail.com",
+  "role" : "USER",
+  "senhaHash" : "$2a$12$5Y9i7Tu0kGX9R6TVSjmtPO6H3sdz3FWFQ/QTSjM6LpDN2WtP/zU9e"
+}, {
+  "id" : "56a0a7b1-61d8-41d6-8401-e8d0a1e8d915",
+  "nome" : "asihaso j aidfjasidjasdas",
+  "email" : "teclado@gmail.com",
+  "role" : "USER",
+  "senhaHash" : "$2a$12$St6xcDa8p7Kgd0dLiIELnuF3xWrOCVAPOQ4bY0DN1pCpNM7sZBq2."
+} ]
